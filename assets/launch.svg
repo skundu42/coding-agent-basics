@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" fill="none">
+  <defs>
+    <linearGradient id="dawn" x2="0" y2="1">
+      <stop stop-color="#403273"/><stop offset=".42" stop-color="#925bb1"/>
+      <stop offset=".76" stop-color="#fc9389"/><stop offset="1" stop-color="#ffcb88"/>
+    </linearGradient>
+    <linearGradient id="night">
+      <stop stop-color="#21214e"/><stop offset=".32" stop-color="#292459" stop-opacity=".96"/>
+      <stop offset=".7" stop-color="#292459" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff6bb"/><stop offset="1" stop-color="#ffac76"/>
+    </linearGradient>
+    <path id="star" d="M0-6 1-1 5 0 1 1 0 6-1 1-5 0-1-1Z" fill="#fff5e8"/>
+    <g id="mast" fill="#24204a">
+      <path d="M-1 0H1V20H4V25H2L6 72H-6L-2 25H-4V20H-1Z"/>
+      <path d="M-7 32H7M-6 35H6" stroke="#24204a" stroke-width="2"/>
+      <circle r="2" fill="#ff9071"/>
+    </g>
+  </defs>
+  <path fill="url(#dawn)" d="M0 0H1000V210H0Z"/>
+  <circle cx="775" cy="156" r="126" fill="#ffa588" opacity=".13"/>
+  <circle cx="775" cy="156" r="105" fill="#ffc489" opacity=".23"/>
+  <circle cx="775" cy="156" r="87" fill="url(#sun)"/>
+  <path fill="#ffc594" opacity=".65" d="M490 136H724L622 131H587L564 126ZM721 114H468L607 109H645L657 111ZM1000 87H864L953 83H1000ZM1000 95H900L967 92H1000ZM835 157H997L906 150Z"/>
+  <path fill="#b76593" d="M290 168 450 147 471 153 522 146 551 156 582 154 637 174 705 158 727 159 753 154 826 175 892 157 936 154 1000 128V210H290Z"/>
+  <path fill="#774884" d="M266 154 393 161 454 150 488 162 525 159 603 182 676 174 730 182 799 170 818 171 897 142 919 140 942 128 1000 119V210H266Z"/>
+  <path fill="#523670" d="M0 140 328 178 402 163 459 178 531 169 627 193 718 196 794 189 898 157 949 152 1000 141V210H0Z"/>
+  <path fill="url(#night)" d="M0 0H1000V210H0Z"/>
+  <g fill="#fff6e2">
+    <circle cx="38" cy="21" r="1"/><circle cx="244" cy="28" r="1.2"/><circle cx="333" cy="73" r="1"/>
+    <circle cx="310" cy="40" r=".9"/><circle cx="427" cy="39" r="1.4"/><circle cx="485" cy="86" r="1"/>
+    <circle cx="558" cy="30" r="1.2"/><circle cx="536" cy="89" r="1.5"/><circle cx="596" cy="60" r="1"/>
+    <circle cx="707" cy="37" r="1.5"/><circle cx="654" cy="16" r="1"/><circle cx="951" cy="43" r="1.2"/>
+    <circle cx="880" cy="32" r="1.2"/><circle cx="907" cy="68" r="1"/><circle cx="71" cy="171" r="1"/>
+    <path opacity=".55" d="M449 94 533 51 536 51ZM583 33 643 4 645 4ZM852 106 929 72 931 72Z"/>
+  </g>
+  <use href="#star" x="383" y="59"/><use href="#star" x="519" y="20"/>
+  <use href="#star" x="638" y="75"/><use href="#star" x="917" y="24"/>
+  <use href="#star" x="446" y="124"/>
+  <!-- Exhaust follows the ship's axis and widens toward the horizon. -->
+  <path fill="#ff9765" d="M792 79 803 91 626 210H528Z"/>
+  <path fill="#fff8ce" d="M793 81 801 89 603 210H550Z"/>
+  <g transform="translate(797 85) rotate(60)">
+    <path fill="#ff673e" d="M-7-26Q-21-17-22 5L-6-7H6L22 5Q21-17 7-26Z"/>
+    <path fill="#292452" d="M-8-10H8L10 0H-10Z"/>
+    <path fill="#fff6db" d="M-9-6Q-17-44 0-72Q17-44 9-6Z"/>
+    <path fill="#b6a7df" d="M0-72Q17-44 9-6H2Q9-39 0-72Z"/>
+    <path fill="#ff6948" d="M-8-53Q-5-65 0-72Q5-65 8-53ZM-11-17H11L10-11H-10Z"/>
+    <circle cy="-36" r="7" fill="#272456"/><circle cy="-36" r="4.5" fill="#80dcfa"/>
+    <path fill="#ff6948" d="M0-26Q6-20 0 4Q-6-20 0-26"/>
+  </g>
+  <use href="#mast" x="877" y="114"/><use href="#mast" x="977" y="90"/>
+  <g fill="#201e41">
+    <path d="M922 180 926 118H942L946 180ZM915 122 909 110H959L953 122ZM917 110V102H951V110ZM933 102V76H935V102ZM943 102V89H945V102Z"/>
+    <path d="M0 189 100 196 181 180 219 182 282 174 318 178 392 170 449 184 477 182 546 203 702 207 815 188 864 181 864 170H901V158H962V146H1000V210H0Z"/>
+  </g>
+  <path stroke="#ffa67b" stroke-width="3" stroke-dasharray="5 4" d="M915 115H954M862 189H933M951 168H995"/>
+  <circle cx="934" cy="76" r="2" fill="#ff9373"/>
+</svg>
