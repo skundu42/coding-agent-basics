@@ -1,11 +1,9 @@
-# The missing minute: Four green tests and a stranded passenger
+# A minute late with four passing tests
 
-**25-minute live demo · Developer conference · No prior experience with coding agents required**
+**25-minute live demo · Engineering teams · No coding agent experience required**
 
-It’s 08:00 at Selene Spaceport. The 08:10 flight to Titan has opened its doors. The departure board disagrees. Every automated test is green.
+A priority-one incident is ten minutes from its response deadline. The service desk expects a warning. The dashboard says everything is on track. All four tests pass.
 
-In this session, the audience will decide what the board should say before Codex sees the ticket. Together we'll bring the report in through a GitHub plugin, ask the agent to write a failing test, then give it permission to change one rule. We'll run a shared skill against the patch and move the clock forward one minute to see whether the fix holds for a different passenger.
+In this live debugging session, the audience will decide what evidence would justify a fix. We'll retrieve a fictional operations ticket with the GitHub plugin, ask Codex to plan one regression test and stop the agent before it changes the implementation. Once the test fails for the right reason, we'll review a small patch, run a shared Codex skill and advance the simulated clock to check a second incident.
 
-Along the way, we'll pause at three decisions that belong to the developer. What context can the agent see? Which edits are in scope? What evidence would convince us to ship?
-
-You'll leave with a browser-based lab you can run with your team, a reusable Codex skill and a review exercise that works even when your organization restricts external integrations.
+You'll leave with a practical way to scope an agent's access, challenge a plausible answer and verify a change independently. The accompanying open-source workshop runs locally with a browser and Node.js, including a path for teams that restrict external integrations.
